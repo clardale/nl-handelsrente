@@ -6,6 +6,13 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
 
+keywords = ["nederland", "zzp"]
+
+[project.urls]
+Homepage = "https://zzp.clardale.com/wettelijke-rente"
+Source = "https://github.com/clardale/nl-handelsrente"
+Issues = "https://github.com/clardale/nl-handelsrente/issues"
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
